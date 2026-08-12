@@ -1,0 +1,24 @@
+# Web Framework
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Database
+sqlalchemy
+asyncpg
+alembic
+psycopg2-binary
+
+# Task Queue & Cache
+celery
+redis
+
+# Trading & Analysis
+pandas
+pandas-ta
+websockets
+
+# Security
+python-jose[cryptography]
+passlib[bcrypt]
+python-dotenv
